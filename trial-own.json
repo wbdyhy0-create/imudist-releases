@@ -8,11 +8,15 @@
     "ar": "ميزات جديدة\n• عند التشغيل الأول بعد التثبيت تظهر نافذة صغيرة لاختيار لغة الواجهة: العبرية أو الإنجليزية أو الإسبانية أو العربية أو الروسية. النقر على لغة يغلق النافذة ويفتح البرنامج بها. في النسخة التجريبية تظهر النافذة بعد الموافقة على شروط التجربة.\n\nتحسينات\n• ستعرض نافذة التحديث ما هو جديد بلغة الواجهة، ابتداءً من التحديث الذي يلي هذا الإصدار.\n\nإصلاحات\n• في الواجهة بالإنجليزية والروسية، يعرض مربع «عكس» في التفاف النص وأنماط الكائنات الكلمة الصحيحة من جديد.\n• أصبحت بطاقة جولة الأدوات تُقرأ باتجاه لغة الواجهة.",
     "ru": "Новые возможности\n• При первом запуске после установки небольшое окно предлагает выбрать язык интерфейса: иврит, английский, испанский, арабский или русский. Щелчок по языку закрывает окно, и программа открывается на нём. В пробной версии это окно появляется после принятия условий пробного периода.\n\nУлучшения\n• Окно обновления будет показывать список изменений на языке интерфейса — начиная с обновления, следующего за этой версией.\n\nИсправления\n• В окнах «Обтекание текстом» и «Стили объекта» флажок снова называется «Инвертировать».\n• Карточка обзора инструментов теперь читается в направлении языка интерфейса."
   },
-  "pub_date": "2026-11-29T09:47:24.098Z",
+  "pub_date": "2026-11-29T09:47:28.194Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdnZHN1Q5NU1Ra0lXWTMvNFkyUWdUQ09SaC8zNVU0SjJDNVZ4TytLNG54emVjY0ZIVUR2WVpGMUNLK3I0S3luYzdmTjE4NHRKb3h6M3pzcEZIL1VUUkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ1NDMyCWZpbGU6ZU1vb2QgVHJpYWwgMzBfMC4wLjYzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjAuNjMKNGhpRzh6WFZKSlV1N2dxYVBwZVE3RWJLb2V6dDViYWdhTnplenljNVdiclRTeUZya0Y3YWFkV1V5U3pOWlR0aVZrU2xBVXhBa0NiaklMRkdIL1ZHRFE9PQo=",
       "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.63-trial30/eMood-Trial30_0.0.63_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmo2R2tvQU5pTitKc3FQcG9HZWZjOFNPdit0bEJtbEZoeDhhV3dDZGkzbzczQ1p5YzIyZlF2WkFwUGtGaGJrZzZRdVJ3ajhDN0t3dmQ5WXpiODRCaFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ1MjA2CWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC42MwowV1JIZ0dRRlNBbDNzZUFLaHZrYVBqL0xMZGFud0Vjb0lQSnVpWDZYMnNtcmlSbHhoQWdta3g1N0hLZUFWOFpKSExIOG1GbjE2bjBXaktWUFFYVjhEQT09Cg==",
+      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.63-trial30/eMood-Trial30_0.0.63_aarch64.app.tar.gz"
     }
   }
 }

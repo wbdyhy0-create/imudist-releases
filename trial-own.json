@@ -1,7 +1,7 @@
 {
   "version": "0.0.62",
   "notes": "חידושים\n• ״קובץ״ > ״ייבוא״ > ״הערות PDF…״ קורא את ההערות שמגיה או לקוח כתבו על קובץ PDF אל חלונית חדשה (״חלון״ > ״הערות״ > ״הערות PDF״). לחיצה על הערה עוברת למקום שלה בעמוד.\n• בחלון ״הגדרות מסמך״ יש כפתור ״תצוגה מקדימה״: השינויים נראים מיד בעמודים של המסמך עצמו, ו״ביטול״ מחזיר הכול כפי שהיה.\n• תפריט ״פריסה״ סודר מחדש ונוספו בו: שכפול והסתרה של כפולה, ״הפוך פריסה…״, מעברי עמודים, סף תצוגה וצבע לקווי עזר, כללי פריסה גמישה חדשים בחלון משלהם, ועדכון תוכן העניינים עם סגנונות תוכן עניינים.\n• ״עריכה״ > ״גיבוי והעברת הגדרות…״ שומר בקובץ אחד את קיצורי המקשים, סביבות העבודה, ההעדפות וההגדרות השמורות, ומשחזר אותם במחשב הזה או באחר.\n• בחלון ייצוא ה-PDF אפשר לייצא הגדרה שמורה לקובץ (״ייצא הגדרה לקובץ…״) ולייבא הגדרה מקובץ.\n• ״עריכה״ > ״העדפות״ הוא תפריט משנה בסדר חדש, עם עמודים משלהם לקנה מידה של הממשק ולטיפול בלוח ההעתקה, והגדרה ״מימין לשמאל״ לכיוון של טקסט, מסמכים וטבלאות חדשים.\n\nשיפורים\n• עמודים בזוגות עומדים כמו בספר: עמוד 1 לבד ואחריו 2-3, 4-5, צמודים זה לזה. מסמך חדש מתחיל בעמודים זה מול זה.\n• במעבר בין שפת ממשק מימין לשמאל לשפה משמאל לימין, המסמכים הפתוחים מקבלים את כיוון הכריכה של הממשק (אלא אם נקבעה בהעדפות כריכה קבועה).\n• בחירת טקסט בגרירה פועלת כבר מהלחיצה הראשונה על מסגרת, גם מהשוליים שלה ובין מסגרות וטורים מקושרים.\n• עמודת החלוניות ברורה יותר, עם קו מפריד וידית לכל קבוצה, ואת חלונית העמודים הפתוחה אפשר לקצר בידית שבתחתיתה. פסי הגלילה דקים בכל התוכנה.\n• סביבת העבודה הבסיסית נפתחת כעמודה סגורה, בלי חלונית פתוחה.\n• בסרגל העליון חזרו תפריטי ראשי החץ והעובי לקו נבחר, והגודל, הצבע והחדות לכלי המברשת.\n• מקשים חדשים בערכת הקיצורים של התוכנה: Ctrl+J ״עבור לעמוד…״, Ctrl+Shift+P הוספת עמוד, Alt+PageUp ו-Alt+PageDown הכפולה הקודמת והבאה. לחיבור נתיבים אין עוד מקש.\n\nתיקונים\n• אחרי החלפת שפת הממשק, סוגריים כבר לא מוצגים הפוכים (למשל ליד מספר העמודים).\n• מקשי החיצים כבר לא הולכים וחוזרים בין פסקאות שנקראות בכיוונים שונים, גם בעורך הסיפור, ועורך ההערה נקרא בכיוון שבו ההערות מוצגות.\n• בתפריטים מימין לשמאל יש רווח בין שם הפקודה לקיצור, ובשפות משמאל לימין חץ תפריט המשנה פונה לכיוון הנכון.",
-  "pub_date": "2026-11-29T07:06:09.700Z",
+  "pub_date": "2026-11-29T07:06:12.856Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdnRHcDJQb2ZVK2tqVERRVE1kRXd6eVN6b3JUdXd0TFphVjFOM05xWVl2R2hmMTVzYy82TnN5bFF2YWk5UlpMcnBROUdzcFRpazFWVXRDOG1SbWpEV1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM0MzMxCWZpbGU6ZU1vb2QgVHJpYWwgMzBfMC4wLjYyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjAuNjIKU2tKcTVJcFQvVW9VVHBwN1BoaVhmR05VcENzQXljMVJXTWFwWXZ1TlZmVmdzMkM1aERhM0xCQ3JpN2xSTWZ5cm5raGwyU01neGJvaE9uT21ubEhaQ1E9PQo=",
@@ -10,6 +10,10 @@
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmlHNTU1RDROTjFvYkQ3am8xbTBmVEFTc0w0eHQ0bzNLck9hODBqeUVGdkRyR1JUK3lYQmVYc3ZUUDdPeFpiTm5pc3p0NEhFOHJrY2R6ckh3WnZkR0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM0MjU1CWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC42MgptL0JKN3dFK292dW9KdG9tS0VNLytWaUhUdjZMY3ozZUpTeFF2cUlvVmtjV05La3dNNm1ZQ1ViZDE0QUo4WnRBQ3lyRnFiTXg3WkRUMmwrcUZNKzRCQT09Cg==",
       "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.62-trial30/eMood-Trial30_0.0.62_aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdnIzZ3BTYVlpY1hWTjUrZDRUVXp2VWhPamd6SERGRjhmVHI2WFVGeU0zb0J5ZFVnUVJjQzExU0g2NTF5aXovUGZFUG8zYVozZUNmbjdRYXRqSHlTUWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM1ODUzCWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC42MgpCT2R5OVQ0c2N4UVd0b25QbnlHTGRLd3pYdnlzbGRORU1yc1JKM3V0TzEvaXJiM2h4RHNVaC9qQjMzY09QanVIL0NNbHJRcWZHQkJFNHE5VVNwSG9CZz09Cg==",
+      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.62-trial30/eMood-Trial30_0.0.62_x86_64.app.tar.gz"
     }
   }
 }

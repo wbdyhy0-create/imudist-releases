@@ -9,17 +9,17 @@
 
 **גרסה 0.0.63**
 
+**חובה לקרוא את [מדריך ההתקנה המאויר](https://imudist-preview-838ca5.vercel.app/he/install.html) לפני ההורדה.** כפתור ההורדה מחכה בסוף המדריך.
+
 | מערכת | הורדה |
 |---|---|
-| Windows | [eMood-Trial30-Windows.exe](https://imudist-preview-838ca5.vercel.app/api/dl?f=win) |
-| Mac עם שבב Apple (M1 ומעלה) | [eMood-Trial30-Mac-AppleSilicon.dmg](https://imudist-preview-838ca5.vercel.app/api/dl?f=mac-arm) |
-| Mac עם Intel | [eMood-Trial30-Mac-Intel.dmg](https://imudist-preview-838ca5.vercel.app/api/dl?f=mac-intel) |
+| Windows | [קוראים את המדריך ומורידים](https://imudist-preview-838ca5.vercel.app/he/install.html#windows) |
+| Mac עם שבב Apple (M1 ומעלה) | [קוראים את המדריך ומורידים](https://imudist-preview-838ca5.vercel.app/he/install.html#mac) |
+| Mac עם Intel | [קוראים את המדריך ומורידים](https://imudist-preview-838ca5.vercel.app/he/install.html#mac) |
 
 <!-- trial30:end -->
 
 ## איך מתקינים
-
-[מדריך התקנה מאויר](https://imudist-preview-838ca5.vercel.app/he/install.html)
 
 1. **Windows:** מריצים את הקובץ.
    - אם מופיע "Windows protected your PC": לוחצים "מידע נוסף" ואז "הפעל בכל זאת".
@@ -34,7 +34,7 @@
 
 ## מופיעה הודעה? כך פותחים את eMood
 
-eMood עדיין ללא חתימה רשמית, ולכן המחשב עשוי לשאול לפני הפתיחה הראשונה. הפתרונות כאן מיועדים לקובץ שהורדתם מהעמוד הזה.
+eMood עדיין ללא חתימה רשמית, ולכן המחשב עשוי לשאול לפני הפתיחה הראשונה. הפתרונות כאן מיועדים לקובץ שהורדתם מהאתר הרשמי של eMood.
 
 ### Mac:&rlm; Apple לא יכולה לבדוק את התוכנה, או לאמת את המפתח
 
@@ -66,6 +66,6 @@ xattr -dr com.apple.quarantine "/Applications/eMood Trial 30.app"
 
 כל הגרסאות הקודמות נמצאות ב[עמוד ההפצות](https://github.com/wbdyhy0-create/imudist-releases/releases).
 
-פרטיות: בלחיצה על קישור ההורדה נרשמים, לצורך ספירת הורדות בלבד, השעה, המדינה (בקירוב), המערכת שבחרתם ופרטי הדפדפן. כתובת האינטרנט שלכם אינה נשמרת.
+פרטיות: בהורדת קובץ נרשמים, לצורך ספירת הורדות בלבד, השעה, המדינה (בקירוב), המערכת שבחרתם ופרטי הדפדפן. כתובת האינטרנט שלכם אינה נשמרת.
 
 </div>

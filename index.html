@@ -23,6 +23,11 @@
   ul { margin: 4px 0 0; padding-inline-start: 20px; }
   code { font-family: Consolas, Menlo, monospace; font-size: 12px; padding: 1px 5px; border-radius: 4px; background: rgba(127, 127, 127, 0.16); unicode-bidi: isolate; word-break: break-all; }
   small { color: var(--dim); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { border-top: 1px solid #d3ccc2; padding: 9px 0; padding-inline-end: 10px; text-align: start; vertical-align: top; }
+  th { font-weight: 600; }
+  td:first-child { width: 38%; }
+  td a { color: var(--accent); }
   p.privacy { margin: 20px 4px 0; color: var(--on-bg-dim); font-size: 13px; text-align: center; }
 </style>
 </head>
@@ -55,13 +60,25 @@
       </li>
       <li><strong>Mac:</strong> גוררים את eMood ל-Applications ופותחים. בפעם הראשונה macOS חוסם את התוכנה (היא עוד לא רשומה אצל Apple):
         <ul>
-          <li>בהודעה לוחצים <strong>Done</strong> (לא "Move to Trash"), פותחים <strong>הגדרות המערכת ← פרטיות ואבטחה</strong>, גוללים למטה, לוחצים <strong>Open Anyway</strong> ("פתח בכל זאת") ומאשרים בסיסמה. צריך לעשות את זה פעם אחת בלבד.</li>
+          <li>בהודעה לוחצים <strong>Done</strong> (לא "Move to Trash"), פותחים <strong>הגדרות המערכת ← פרטיות ואבטחה</strong>, גוללים למטה, לוחצים <strong>Open Anyway</strong> ("פתח בכל זאת") ומאשרים בסיסמה.</li>
           <li>ב-macOS 14 ומטה אפשר גם ללחוץ ימני על התוכנה ואז "פתח".</li>
-          <li>אם כתוב שהתוכנה "פגומה": פותחים את Terminal, מריצים <code dir="ltr">xattr -dr com.apple.quarantine &quot;/Applications/eMood Trial 30.app&quot;</code> ופותחים שוב.</li>
+          <li>אם מופיעה הודעה אחרת, למשל שהתוכנה "פגומה": ראו <strong>הודעות אבטחה</strong> למטה.</li>
         </ul>
       </li>
     </ol>
     <p><small>אחרי ההתקנה הראשונה התוכנה מתעדכנת לבד: כשיוצאת גרסה חדשה מופיעה בה הודעה, ולחיצה אחת מתקינה אותה.</small></p>
+  </section>
+
+  <section>
+    <h2>הודעות אבטחה: מה עושים</h2>
+    <table>
+      <tr><th>ההודעה</th><th>מה עושים</th></tr>
+      <tr><td><strong>Mac:</strong>&rlm; Apple לא יכולה לבדוק את התוכנה, או לאמת את המפתח</td><td>זה צפוי, כי eMood עוד לא עברה את האימות של Apple. הודעה כזאת אינה אומרת בהכרח שהקובץ פגום. אם הורדתם מהעמוד הזה, פועלים לפי הוראות ה-Mac שלמעלה.</td></tr>
+      <tr><td><strong>Mac:</strong> התוכנה "פגומה" ואי אפשר לפתוח אותה</td><td>לא מנסים לעקוף את ההודעה. מוחקים את התוכנה ואת קובץ ההתקנה, ומורידים מחדש מהעמוד הזה. אם ההודעה חוזרת, <a href="https://imudist-preview-838ca5.vercel.app/he/support.html#s-contact" target="_top">פונים לתמיכה</a>.</td></tr>
+      <tr><td><strong>Mac:</strong> התוכנה תזיק למחשב, או הועברה לפח</td><td>לא פותחים. מוחקים את הקובץ <a href="https://imudist-preview-838ca5.vercel.app/he/support.html#s-contact" target="_top">ופונים לתמיכה</a>.</td></tr>
+      <tr><td><strong>Windows:</strong>&rlm; <bdi dir="ltr">"Windows protected your PC"</bdi></td><td>אם הורדתם מהעמוד הזה, לוחצים "מידע נוסף" ואז "הפעל בכל זאת".</td></tr>
+      <tr><td>אנטי-וירוס מזהה איום</td><td>לא פותחים את הקובץ, <a href="https://imudist-preview-838ca5.vercel.app/he/support.html#s-contact" target="_top">ופונים לתמיכה</a>.</td></tr>
+    </table>
   </section>
 
   <p class="privacy">פרטיות: בלחיצה על כפתור ההורדה נרשמים, לצורך ספירת הורדות בלבד, השעה, המדינה (בקירוב), המערכת שבחרתם ופרטי הדפדפן. כתובת האינטרנט שלכם אינה נשמרת.</p>

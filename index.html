@@ -23,11 +23,6 @@
   ul { margin: 4px 0 0; padding-inline-start: 20px; }
   code { font-family: Consolas, Menlo, monospace; font-size: 12px; padding: 1px 5px; border-radius: 4px; background: rgba(127, 127, 127, 0.16); unicode-bidi: isolate; word-break: break-all; }
   small { color: var(--dim); }
-  h3 { margin: 14px 0 4px; padding-top: 12px; border-top: 1px solid #d3ccc2; font-size: 15px; }
-  h3 + p { margin: 0; }
-  code.cmd { display: block; margin-top: 6px; padding: 8px 10px; text-align: left; background: #fff; border: 1px solid #d3ccc2; user-select: all; }
-  p.more { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid #d3ccc2; font-weight: 600; }
-  p.more a { color: var(--accent); }
   p.privacy { margin: 20px 4px 0; color: var(--on-bg-dim); font-size: 13px; text-align: center; }
 </style>
 </head>
@@ -41,11 +36,13 @@
 
   <!-- trial30:start -->
   <style>
-    .gate-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-bottom: 14px; }
-    a.gate-guide { display: block; padding: 10px 18px; border: 3px solid #E8710A; border-radius: 12px; background: #fff; color: #172D46; text-decoration: none; box-shadow: 0 6px 18px rgba(232, 113, 10, .28); }
-    a.gate-guide strong { display: block; font-size: 19px; }
-    a.gate-guide span { display: block; font-size: 14px; font-weight: 700; color: #9A3B00; }
-    p.gate-version { margin: 0; font-weight: 600; }
+    .gate-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; margin-bottom: 12px; }
+    .gate-head h2 { margin: 0; }
+    span.gate-version { font-size: 15px; font-weight: 600; }
+    .gate-top { margin-bottom: 14px; text-align: center; }
+    a.gate-guide { display: inline-block; padding: 6px 18px; border: 2px solid #E8710A; border-radius: 10px; background: #fff; color: #172D46; line-height: 1.4; text-decoration: none; box-shadow: 0 3px 10px rgba(232, 113, 10, .2); }
+    a.gate-guide strong { display: block; font-size: 16px; }
+    a.gate-guide span { display: block; font-size: 12.5px; font-weight: 700; color: #9A3B00; }
     dialog.gate { width: min(440px, calc(100% - 32px)); padding: 22px; border: 0; border-radius: 14px; background: var(--card); color: var(--text); }
     dialog.gate::backdrop { background: rgba(10, 18, 28, .66); }
     dialog.gate p { margin: 8px 0 0; }
@@ -54,10 +51,12 @@
     dialog.gate p.gate-again a { color: var(--accent); }
   </style>
   <section>
-    <h2>גרסת 30 יום</h2>
+    <div class="gate-head">
+      <h2>גרסת 30 יום</h2>
+      <span class="gate-version">גרסה <bdi>0.0.63</bdi></span>
+    </div>
     <div class="gate-top">
       <a class="gate-guide" href="https://imudist-preview-838ca5.vercel.app/he/install.html"><strong>מדריך התקנה מאויר</strong><span>חובה לקרוא את המדריך לפני ההורדה</span></a>
-      <p class="gate-version">גרסה <bdi>0.0.63</bdi></p>
     </div>
     <a class="button" data-gate href="https://imudist-preview-838ca5.vercel.app/he/install.html#windows">Windows</a>
     <a class="button secondary" data-gate href="https://imudist-preview-838ca5.vercel.app/he/install.html#mac">Mac עם שבב Apple (M1 ומעלה)</a>
@@ -84,52 +83,6 @@
     })
   </script>
   <!-- trial30:end -->
-
-  <section>
-    <h2>איך מתקינים</h2>
-    <ol>
-      <li><strong>Windows:</strong>
-        <ul>
-          <li>אם מופיע "Windows protected your PC", לוחצים "מידע נוסף" ואז "הפעל בכל זאת".</li>
-          <li>אם לוחצים על קובץ ההתקנה שבתיקיית ההורדות והוא לא נפתח: לוחצים עליו בלחצן הימני ובוחרים <strong>מאפיינים</strong> (Properties). בתחתית החלון מסמנים <strong>בטל חסימה</strong> (Unblock) ולוחצים <strong>אישור</strong> (OK). אחר כך לוחצים שוב על הקובץ, והוא ייפתח.</li>
-        </ul>
-      </li>
-      <li><strong>Mac:</strong> גוררים את eMood ל-Applications ופותחים. בפעם הראשונה macOS חוסם את התוכנה (היא עוד לא רשומה אצל Apple):
-        <ul>
-          <li>בהודעה לוחצים <strong>Done</strong> (לא "Move to Trash"), פותחים <strong>הגדרות המערכת ← פרטיות ואבטחה</strong>, גוללים למטה, לוחצים <strong>Open Anyway</strong> ("פתח בכל זאת") ומאשרים בסיסמה.</li>
-          <li>ב-macOS 14 ומטה אפשר גם ללחוץ ימני על התוכנה ואז "פתח".</li>
-          <li>אם כתוב שהתוכנה "פגומה", הפתרון נמצא למטה, תחת <strong>מופיעה הודעה?</strong></li>
-        </ul>
-      </li>
-    </ol>
-    <p><small>אחרי ההתקנה הראשונה התוכנה מתעדכנת לבד: כשיוצאת גרסה חדשה מופיעה בה הודעה, ולחיצה אחת מתקינה אותה.</small></p>
-  </section>
-
-  <section>
-    <h2>מופיעה הודעה? כך פותחים את eMood</h2>
-    <p><small>eMood עדיין ללא חתימה רשמית, ולכן המחשב עשוי לשאול לפני הפתיחה הראשונה. הפתרונות כאן מיועדים לקובץ שהורדתם מהאתר הרשמי של eMood.</small></p>
-
-    <h3>Mac:&rlm; Apple לא יכולה לבדוק את התוכנה, או לאמת את המפתח</h3>
-    <p>לוחצים <strong>Done</strong>, פותחים <strong>הגדרות המערכת ← פרטיות ואבטחה</strong>, גוללים למטה, לוחצים <strong>Open Anyway</strong> ומאשרים. eMood תיפתח.</p>
-
-    <h3>Mac:&rlm; התוכנה "פגומה" ואי אפשר לפתוח אותה</h3>
-    <ol>
-      <li>מוודאים ש-eMood נמצאת בתיקיית Applications.</li>
-      <li>פותחים את Terminal: לוחצים ⌘ ורווח, כותבים Terminal ולוחצים Enter.</li>
-      <li>מדביקים את השורה הזאת ולוחצים Enter:
-        <code class="cmd" dir="ltr">xattr -dr com.apple.quarantine &quot;/Applications/eMood Trial 30.app&quot;</code></li>
-      <li>פותחים את eMood.</li>
-    </ol>
-    <p><small>הפקודה מסירה את סימון ההורדה מ-eMood בלבד, ולא משנה את הגדרות האבטחה של ה-Mac. עדיין לא נפתחת? מוחקים אותה, מורידים שוב וחוזרים על השלבים.</small></p>
-
-    <h3>Mac:&rlm; לחצתם בטעות על "Move to Trash"</h3>
-    <p>פותחים שוב את קובץ ההתקנה, גוררים את eMood ל-Applications ופותחים. בהודעה לוחצים <strong>Done</strong>, וממשיכים עם <strong>Open Anyway</strong> כמו שכתוב למעלה.</p>
-
-    <h3>Windows:&rlm; <bdi dir="ltr">"Windows protected your PC"</bdi></h3>
-    <p>לוחצים "מידע נוסף" ואז "הפעל בכל זאת".</p>
-
-    <p class="more">מופיעה הודעה אחרת? <a href="https://imudist-preview-838ca5.vercel.app/he/support.html#s-contact" target="_top">כתבו לנו</a> מה כתוב בה, ונעזור.</p>
-  </section>
 
   <p class="privacy">פרטיות: בהורדת קובץ נרשמים, לצורך ספירת הורדות בלבד, השעה, המדינה (בקירוב), המערכת שבחרתם ופרטי הדפדפן. כתובת האינטרנט שלכם אינה נשמרת.</p>
 </main>

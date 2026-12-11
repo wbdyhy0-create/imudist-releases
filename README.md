@@ -9,13 +9,13 @@
 
 **גרסה 0.0.72**
 
-**חובה לקרוא את [מדריך ההתקנה](https://imudist-preview-838ca5.vercel.app/he/install.html) לפני ההורדה.** כפתור ההורדה מחכה בסוף המדריך.
+**חובה לקרוא את [מדריך ההתקנה](https://emood.app/he/install.html) לפני ההורדה.** כפתור ההורדה מחכה בסוף המדריך.
 
 | מערכת | הורדה |
 |---|---|
-| Windows | [קוראים את המדריך ומורידים](https://imudist-preview-838ca5.vercel.app/he/install.html#windows) |
-| Mac עם שבב Apple (M1 ומעלה) | [קוראים את המדריך ומורידים](https://imudist-preview-838ca5.vercel.app/he/install.html#mac) |
-| Mac עם Intel | [קוראים את המדריך ומורידים](https://imudist-preview-838ca5.vercel.app/he/install.html#mac) |
+| Windows | [קוראים את המדריך ומורידים](https://emood.app/he/install.html#windows) |
+| Mac עם שבב Apple (M1 ומעלה) | [קוראים את המדריך ומורידים](https://emood.app/he/install.html#mac) |
+| Mac עם Intel | [קוראים את המדריך ומורידים](https://emood.app/he/install.html#mac) |
 
 <!-- trial30:end -->
 

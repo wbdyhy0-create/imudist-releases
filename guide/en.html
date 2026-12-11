@@ -1,0 +1,39 @@
+<section class="inst" id="install-guide">
+<div class="wrap">
+<h1 class="title">Installation guide</h1>
+<p class="lede">A few short steps, with illustrations. Choose your computer.</p>
+<p class="inst-must">Required reading before downloading. The download button is at the end of the part for your computer.</p>
+<p class="inst-why">eMood does not carry an official signature yet, so your computer may ask before the first opening. This is expected, and every message has a solution here. The solutions are meant for a file you downloaded from the official eMood site.</p>
+<nav class="inst-nav"><a class="btn ghost" href="#windows">Windows</a><a class="btn ghost" href="#mac">Mac</a></nav>
+<h2 class="os" id="windows">Windows</h2>
+<ol class="inst-steps">
+<li><h3>Open the file you downloaded</h3><p>In the Downloads folder, double-click eMood-Trial30-Windows.exe.</p><figure class="ill"><div class="mock"><div class="m-body"><div class="m-file"><span class="m-icon">eM</span><span class="m-hi">eMood-Trial30-Windows.exe</span></div></div></div><figcaption>Illustration</figcaption></figure></li>
+<li><h3>If “Windows protected your PC” appears</h3><p>Click “More info”, then “Run anyway”.</p><figure class="ill"><div class="mock m-blue"><div class="m-body"><strong>Windows protected your PC</strong><div>An unrecognized app was stopped before starting.</div><div class="m-row"><span class="m-link m-hi">More info</span></div><div class="m-row end"><span class="m-btn m-hi">Run anyway</span></div></div></div><figcaption>Illustration</figcaption></figure></li>
+<li><h3>If you click and the file does not open</h3><p>Right-click the file and choose “Properties”. At the bottom of the window tick “Unblock”, click “OK” and open the file again.</p><figure class="ill"><div class="mock"><div class="m-bar">Properties</div><div class="m-body"><div>Security: this file came from another computer.</div><div class="m-row"><span class="m-box m-hi">✓</span><span>Unblock</span></div><div class="m-row end"><span class="m-btn m-hi">OK</span></div></div></div><figcaption>Illustration</figcaption></figure></li>
+<li><h3>Finish the installation</h3><p>Follow the installer window. From then on eMood updates itself: a message appears in it when a new version is out.</p></li>
+</ol>
+<div class="inst-done" data-read="win">
+<h3>Finished reading? Now you can download</h3>
+<div class="inst-done-buttons"><a class="btn primary" href="https://emood.app/api/dl?f=win" data-dl="win"><span>I have read the guide: download for Windows</span></a></div>
+<p class="inst-started" role="status" hidden>Your download has started. When the file arrives, follow the steps above.</p>
+<p class="inst-privacy">Privacy: clicking a download button records, only to count downloads, the time, the country (approximate), the system you chose and browser details. Your internet address is not kept.</p>
+</div>
+<h2 class="os" id="mac">Mac</h2>
+<div class="inst-which"><h3>Which Mac do you have?</h3><p>Open the Apple menu and choose “About This Mac”. If it shows “Chip” followed by Apple M, download the file for the Apple chip. If it shows “Processor” followed by Intel, download the file for Intel.</p><p>Intel Mac: macOS 10.15 or later. Apple chip: macOS 11 or later.</p></div>
+<ol class="inst-steps">
+<li><h3>Open the installer</h3><p>In the Downloads folder, double-click the DMG file you downloaded.</p><figure class="ill"><div class="mock"><div class="m-body"><div class="m-file"><span class="m-icon">eM</span><span class="m-hi">eMood Trial 30 (.dmg)</span></div></div></div><figcaption>Illustration</figcaption></figure></li>
+<li><h3>Drag eMood to Applications</h3><p>In the window that opens, drag the eMood icon onto the Applications folder. Start eMood from there, not from the installer window.</p><figure class="ill"><div class="mock" dir="ltr"><div class="m-bar">eMood Trial 30</div><div class="m-drag"><div><div class="m-app">eM</div><span class="m-name">eMood</span></div><span class="m-arrow" aria-hidden="true">→</span><div class="m-hi"><div class="m-folder">A</div><span class="m-name">Applications</span></div></div></div><figcaption>Illustration</figcaption></figure></li>
+<li><h3>Open it, and click Done</h3><p>The first time, macOS says it cannot verify the program. Click “Done”, not “Move to Trash”.</p><figure class="ill"><div class="mock"><div class="m-body"><strong>“eMood” was not opened</strong><div>Apple could not verify the program.</div><div class="m-row end"><span class="m-btn">Move to Trash</span><span class="m-btn m-hi">Done</span></div></div></div><figcaption>Illustration</figcaption></figure></li>
+<li><h3>Approve it in the settings</h3><p>Open System Settings → Privacy &amp; Security, scroll down, click “Open Anyway” and confirm with your password. On macOS 14 and earlier you can also right-click the program and choose Open.</p><figure class="ill"><div class="mock"><div class="m-bar">Privacy &amp; Security</div><div class="m-body"><div>“eMood” was blocked.</div><div class="m-row end"><span class="m-btn m-hi">Open Anyway</span></div></div></div><figcaption>Illustration</figcaption></figure></li>
+<li id="mac-damaged"><h3>If it says eMood is “damaged”</h3><p>Open Terminal (press ⌘ and Space, type Terminal and press Enter), paste this line and press Enter. Then open eMood.</p><div class="copyrow"><code dir="ltr">xattr -dr com.apple.quarantine "/Applications/eMood Trial 30.app"</code><button type="button" class="copy" data-copy><span>Copy</span><span hidden>Copied</span></button></div><p>The command removes the download mark from eMood only; it does not change the security settings of your Mac. It is meant for a file you downloaded from the official site. Still not opening? Delete it, download it again and repeat the steps.</p></li>
+<li><h3>Clicked “Move to Trash” by mistake?</h3><p>Open the installer again, drag eMood to Applications and open it. In the message click “Done” and continue to the approval in the settings.</p></li>
+</ol>
+<p class="inst-updates">After the first installation the program updates itself: when a new version comes out a message appears in it, and one click installs it.</p>
+<div class="inst-done" data-read="mac">
+<h3>Finished reading? Now you can download</h3>
+<div class="inst-done-buttons"><a class="btn primary" href="https://emood.app/api/dl?f=mac-arm" data-dl="mac-arm"><span>I have read the guide: Mac with an Apple chip</span></a><a class="btn primary" href="https://emood.app/api/dl?f=mac-intel" data-dl="mac-intel"><span>I have read the guide: Mac with Intel</span></a></div>
+<p class="inst-started" role="status" hidden>Your download has started. When the file arrives, follow the steps above.</p>
+<p class="inst-privacy">Privacy: clicking a download button records, only to count downloads, the time, the country (approximate), the system you chose and browser details. Your internet address is not kept.</p>
+</div>
+</div>
+</section>

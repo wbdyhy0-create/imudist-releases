@@ -1,0 +1,76 @@
+/* The installation guide inside the page of downloads (made by export_guide_for_releases.py in the site folder, from assets/install.css) */
+.inst { --paper: #F0ECE3; --ink: #241c1c; --navy-ink: #172D46; --rule: #d6d0c4; --muted: #5a5252; --sky-ink: #0B5E86; --sky-btn: #0b5cff; --ff-display: inherit; --ff-latin: Consolas, Menlo, monospace; }
+section.guide-card { background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 12px; padding: 28px clamp(18px, 3vw, 40px); margin-top: 16px; }
+.inst .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; text-align: center; }
+.inst .btn.primary { background: #0b5cff; color: #fff; }
+.inst .btn.ghost { border: 1px solid #0b5cff; color: #0b5cff; background: transparent; }
+.inst h1.title { margin: 0; font-size: 1.9rem; line-height: 1.25; }
+.inst .lede { margin: 8px 0 0; font-size: 1.1rem; }
+.inst a:not(.btn) { color: #0B5E86; }
+.inst [hidden] { display: none !important; }
+/* The download buttons, the window after a download, and the installation guide. The page colors are the variables of site.css / theme.css;
+   the drawn system windows (.mock) keep their own colors in every display mode, as pictures would. */
+
+/* ---- a value or a command with its copy button ---- */
+.copyrow { display: flex; align-items: flex-start; gap: 8px; margin-top: 6px; max-width: 100%; }
+.copyrow[hidden], .copy[hidden] { display: none; }
+.copyrow code { flex: 1 1 auto; min-width: 0; direction: ltr; text-align: left; unicode-bidi: isolate; overflow-wrap: anywhere; font-family: Consolas, Menlo, monospace; font-size: .82rem; line-height: 1.55; background: #fff; color: #1b1f24; border: 1px solid #c9ced6; border-radius: 6px; padding: 7px 10px; user-select: all; }
+.copy { flex: 0 0 auto; border: 1px solid #172D46; background: #fff; color: #172D46; border-radius: 6px; padding: 6px 12px; font: inherit; font-size: .85rem; cursor: pointer; }
+.copy:hover { background: #E8F1F8; }
+
+/* ---- in the guide: read it first, and the download at the end of each part ---- */
+.inst .inst-must { margin-top: 14px; display: inline-block; padding: 8px 14px; border: 2px solid #E8710A; border-radius: 8px; font-weight: 700; }
+.inst-done { margin-top: 30px; padding: 20px; border: 3px solid #E8710A; border-radius: 12px; }
+.inst-done h3 { margin: 0 0 12px; font-size: 1.2rem; color: var(--navy-ink); }
+.inst-done-buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.inst-done .inst-started { margin-top: 12px; font-weight: 600; }
+.inst-done .inst-started[hidden] { display: none; }
+.inst-done .inst-privacy { margin-top: 12px; font-size: .82rem; color: var(--muted); }
+
+/* ---- numbered steps, in the window and in the guide ---- */
+.inst-steps { list-style: none; margin: 16px 0 0; padding: 0; counter-reset: step; }
+.inst-steps > li { counter-increment: step; position: relative; padding-inline-start: 44px; margin-top: 20px; }
+.inst-steps > li::before { content: counter(step); position: absolute; inset-inline-start: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--sky-btn); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: .95rem; }
+.inst-steps h3 { margin: 0; font-size: 1.08rem; line-height: 1.45; color: var(--navy-ink); }
+
+.inst .wrap { max-width: 860px; }
+.inst h2.os { margin: 48px 0 0; font-family: var(--ff-display); font-weight: 500; font-size: 2rem; color: var(--navy-ink); border-bottom: 2px solid var(--rule); padding-bottom: 8px; }
+.inst h2.os, .inst li[id] { scroll-margin-top: 90px; }
+.inst-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.inst-which { margin-top: 18px; padding: 16px 18px; border: 1px solid var(--rule); border-radius: 10px; }
+.inst-which h3 { margin: 0 0 4px; font-size: 1.08rem; color: var(--navy-ink); }
+.inst-which p { margin: 6px 0 0; }
+.inst-more { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--rule); }
+.inst h4 { margin: 18px 0 0; font-size: .98rem; }
+
+/* ---- drawn system windows ---- */
+.ill { margin: 12px 0 0; max-width: 420px; }
+.ill figcaption { margin-top: 3px; font-size: .74rem; color: var(--muted); }
+.mock { border: 1px solid #c3c9d2; border-radius: 10px; background: #f4f5f7; color: #1b1f24; font-size: .9rem; line-height: 1.45; overflow: hidden; }
+.mock .m-bar { padding: 6px 12px; background: #e4e7ec; border-bottom: 1px solid #cdd2da; font-weight: 600; font-size: .82rem; }
+.mock .m-body { padding: 12px 14px; }
+.mock .m-row { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.mock .m-row.end { justify-content: flex-end; }
+.mock .m-btn { display: inline-block; padding: 4px 14px; border-radius: 6px; border: 1px solid #b4bbc6; background: #fff; color: #1b1f24; }
+.mock .m-hi { outline: 3px solid #E8710A; outline-offset: 2px; font-weight: 700; border-radius: 6px; }
+.mock .m-file { display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 6px; padding: 8px 10px; direction: ltr; overflow-wrap: anywhere; }
+.mock .m-icon { flex: 0 0 auto; width: 26px; height: 30px; border-radius: 4px; background: #172D46; color: #fff; display: grid; place-items: center; font: 700 .62rem var(--ff-latin); }
+.mock.m-blue { background: #0067B8; border-color: #0067B8; color: #fff; }
+.mock.m-blue .m-link { text-decoration: underline; padding: 0 4px; }
+.mock.m-blue strong { display: block; font-size: 1.1rem; }
+.mock.m-blue .m-btn { background: #fff; border-color: #fff; }
+.mock .m-box { width: 18px; height: 18px; border: 1px solid #5b6572; border-radius: 3px; background: #fff; display: inline-grid; place-items: center; font-weight: 700; font-size: .8rem; }
+.mock .m-drag { display: flex; align-items: center; justify-content: center; gap: 22px; padding: 18px 14px; direction: ltr; }
+.mock .m-app { width: 58px; height: 58px; border-radius: 13px; background: #172D46; color: #fff; display: grid; place-items: center; font: 700 1rem var(--ff-latin); }
+.mock .m-folder { width: 66px; height: 50px; border-radius: 4px 8px 8px 8px; background: #6CB7F0; border-top: 8px solid #4A9BD8; display: grid; place-items: center; font: 700 1.3rem var(--ff-latin); color: #fff; }
+.mock .m-name { display: block; text-align: center; margin-top: 4px; font-size: .78rem; }
+.mock .m-arrow { font-size: 1.8rem; color: #E8710A; font-weight: 700; }
+
+@media (max-width: 560px) {
+  .dlg { padding: 18px 16px; }
+  .inst-steps > li { padding-inline-start: 38px; }
+  .copyrow { flex-wrap: wrap; }
+  .copyrow code { flex-basis: 100%; }
+}
+.inst .inst-why { margin-top: 14px; max-width: 70ch; }
+.inst .inst-updates { margin-top: 22px; }

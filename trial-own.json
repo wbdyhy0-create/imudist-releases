@@ -8,11 +8,15 @@
     "ar": "ميزات جديدة\n• شريط نص صغير فوق إطار النص المحدد: الخط والنمط والحجم والمحاذاة (Ctrl+Alt+K).\n• البحث والاستبدال: استعلامات جاهزة وقائمة كاملة بالأحرف الخاصة.\n• شكلان جديدان للزوايا: غائرة ومزخرفة.\n• يمكن الآن أن يكون ارتفاع نافذة النص سطرين أيضًا.\n• يضم الشريط العلوي للكائن المحدد الآن أزرار الملاءمة وشكل الزاوية وحجمها والظل.\n\nتحسينات\n• أصبحت فترة تجربة البرنامج المثبت 7 أيام من أول تشغيل.\n• تحويل صورة أو فرشاة إلى متجه يعطي أجزاء منفصلة في مجموعة واحدة بنقاط أقل بكثير.\n• أعيد تنظيم قائمة «نافذة»، وتعطي لوحة السجل اسمًا لكل خطوة.\n• تُفتح قائمة الخطوط فورًا، ولأداتي التحديد والنص مؤشرات جديدة.\n\nإصلاحات\n• عند حمل أداة النص دون نص مفتوح، يعطي V و Ctrl أداة التحديد.",
     "ru": "Новые возможности\n• Небольшая панель текста над выбранным текстовым фреймом: шрифт, начертание, размер и выравнивание (Ctrl+Alt+K).\n• Поиск и замена: готовые запросы и полное меню специальных символов.\n• Две новые формы углов: утопленные и фигурные.\n• Окно в тексте теперь может быть и высотой в две строки.\n• На верхней панели выбранного объекта появились кнопки подгонки, форма и размер угла и тень.\n\nУлучшения\n• Пробный период установленной программы теперь 7 дней с первого запуска.\n• Преобразование изображения или кисти в вектор даёт отдельные части в одной группе и намного меньше точек.\n• Меню «Окно» переупорядочено, а панель истории называет каждый шаг.\n• Список шрифтов открывается сразу, а у инструментов выделения и текста новые указатели.\n\nИсправления\n• Когда выбран инструмент «Текст» и текст не открыт, V и Ctrl дают инструмент выделения."
   },
-  "pub_date": "2026-12-12T17:42:48.256Z",
+  "pub_date": "2026-12-12T17:42:53.105Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdm9vcUdoYUlvaTd3MjRWL3FnbVRkTjFVSjQwSEJVQ1Qrb2hpc1QrZk5rZnNCdW00TVN2NklyY0x5SE16OWVNYlB3Q3Z6U0M5RExrTmFKZnJ6Ti9NMkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk2ODk5CWZpbGU6ZU1vb2QgVHJpYWwgMzBfMC4wLjczX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjAuNzMKcnpra1drMTJuVE9HY2cxV0tUVUJMTU50TUFmcCt0L1YydmhvNWNCZUxMelhrTnp5RytiZndsREtJQlB0VzZJV00xcFhKYTA0MlF1OFcrMW5uUU5kQ2c9PQo=",
       "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.73-trial30/eMood-Trial30_0.0.73_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdnIxNVVLTHUrWjdIeHZsR2c5YVN4dE9nbWtUeHZQdFNXS1pPbWVabDlYTkkrNUdEV01oK1Z1WHBrNnA1dy94dkZPSUI4NEJCZTUwMWVYMHp1WisyeEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk2Nzc4CWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC43Mwo2NGxtc0xSNnI5TjRTNzZGTkhNSEg5WHNKSkxDK2pOMXdrdGFacmJyR0FETSt4NTZwcUczR3d4U3MzMTh0ZFlBemxLV3RWb1QvU09BbWY3bmJuNENEUT09Cg==",
+      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.73-trial30/eMood-Trial30_0.0.73_aarch64.app.tar.gz"
     }
   }
 }

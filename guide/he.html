@@ -3,7 +3,7 @@
 <h1 class="title">מדריך התקנה</h1>
 <p class="lede">כמה צעדים קצרים, עם איורים. בוחרים את סוג המחשב.</p>
 <p class="inst-must">חובה לקרוא לפני ההורדה. כפתור ההורדה מחכה בסוף החלק שמתאים למחשב שלכם.</p>
-<p class="inst-why">eMood עדיין ללא חתימה רשמית, ולכן המחשב עשוי לשאול לפני הפתיחה הראשונה. זה צפוי, ולכל הודעה יש כאן פתרון. הפתרונות מיועדים לקובץ שהורדתם מהאתר הרשמי של eMood.</p>
+<p class="inst-why">בגרסת Windows אין עדיין חתימה רשמית, ולכן המחשב עשוי לשאול לפני הפתיחה הראשונה. זה צפוי, ולכל הודעה יש כאן פתרון. הפתרונות מיועדים לקובץ שהורדתם מהאתר הרשמי של eMood.</p>
 <nav class="inst-nav"><a class="btn ghost" href="#windows">Windows</a><a class="btn ghost" href="#mac">Mac</a></nav>
 <h2 class="os" id="windows">Windows</h2>
 <ol class="inst-steps">
@@ -23,10 +23,7 @@
 <ol class="inst-steps">
 <li><h3>פותחים את קובץ ההתקנה</h3><p>בתיקיית ההורדות לוחצים פעמיים על קובץ ה־DMG שהורדתם.</p><figure class="ill"><div class="mock"><div class="m-body"><div class="m-file"><span class="m-icon">eM</span><span class="m-hi">eMood Trial 30 (.dmg)</span></div></div></div><figcaption>איור</figcaption></figure></li>
 <li><h3>גוררים את eMood ל־Applications</h3><p>בחלון שנפתח גוררים את הסמל של eMood אל התיקייה Applications. מפעילים את eMood משם, ולא מתוך חלון ההתקנה.</p><figure class="ill"><div class="mock" dir="ltr"><div class="m-bar">eMood Trial 30</div><div class="m-drag"><div><div class="m-app">eM</div><span class="m-name">eMood</span></div><span class="m-arrow" aria-hidden="true">→</span><div class="m-hi"><div class="m-folder">A</div><span class="m-name">Applications</span></div></div></div><figcaption>איור</figcaption></figure></li>
-<li><h3>פותחים, ולוחצים Done</h3><p>בפעם הראשונה macOS מודיע שהוא לא יכול לאמת את התוכנה. לוחצים „Done”, ולא „Move to Trash”.</p><figure class="ill"><div class="mock"><div class="m-body"><strong>„eMood” לא נפתחה</strong><div>Apple לא יכולה לאמת את התוכנה.</div><div class="m-row end"><span class="m-btn">Move to Trash</span><span class="m-btn m-hi">Done</span></div></div></div><figcaption>איור</figcaption></figure></li>
-<li><h3>מאשרים בהגדרות</h3><p>פותחים „הגדרות המערכת ← פרטיות ואבטחה”, גוללים למטה, לוחצים „Open Anyway” ומאשרים בסיסמה. ב־macOS 14 ומטה אפשר גם ללחוץ ימני על התוכנה ואז „פתח”.</p><figure class="ill"><div class="mock"><div class="m-bar">פרטיות ואבטחה</div><div class="m-body"><div>„eMood” נחסמה.</div><div class="m-row end"><span class="m-btn m-hi">Open Anyway</span></div></div></div><figcaption>איור</figcaption></figure></li>
-<li id="mac-damaged"><h3>אם כתוב ש־eMood „פגומה”</h3><p>פותחים את Terminal (לוחצים ⌘ ורווח, כותבים Terminal ולוחצים Enter), מדביקים את השורה הזאת ולוחצים Enter. אחר כך פותחים את eMood.</p><div class="copyrow"><code dir="ltr">xattr -dr com.apple.quarantine "/Applications/eMood Trial 30.app"</code><button type="button" class="copy" data-copy><span>העתקה</span><span hidden>הועתק</span></button></div><p>הפקודה מסירה את סימון ההורדה מ־eMood בלבד, ולא משנה את הגדרות האבטחה של ה־Mac. היא מיועדת לקובץ שהורדתם מהאתר הרשמי. עדיין לא נפתחת? מוחקים אותה, מורידים שוב וחוזרים על השלבים.</p></li>
-<li><h3>לחצתם בטעות „Move to Trash”?</h3><p>פותחים שוב את קובץ ההתקנה, גוררים את eMood ל־Applications ופותחים. בהודעה לוחצים „Done” וממשיכים לאישור בהגדרות.</p></li>
+<li><h3>לוחצים „פתח”</h3><p>בפתיחה הראשונה macOS שואל אם לפתוח אפליקציה שהורדה מהאינטרנט. לוחצים „פתח”.</p></li>
 </ol>
 <p class="inst-updates">אחרי ההתקנה הראשונה התוכנה מתעדכנת לבד: כשיוצאת גרסה חדשה מופיעה בה הודעה, ולחיצה אחת מתקינה אותה.</p>
 <div class="inst-done" data-read="mac">

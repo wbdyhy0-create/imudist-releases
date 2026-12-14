@@ -1,0 +1,17 @@
+﻿eMood: guía para Windows
+¿Cómo abrir un archivo bloqueado? (solo Windows)
+
+1. Si el navegador bloquea la descarga
+En Edge o Chrome: en el panel de descargas, arriba, haga clic en los tres puntos y elija «Keep». Si vuelve a aparecer una advertencia, haga clic en «Show more» y luego en «Keep anyway».
+
+2. Abra el archivo descargado
+En la carpeta Descargas, haga doble clic en eMood-Trial30-Windows.exe.
+
+3. Si aparece «Windows protegió su PC»
+Haga clic en «Más información» y después en «Ejecutar de todas formas».
+
+4. Si hace clic y el archivo no se abre
+Haga clic con el botón derecho en el archivo y elija «Propiedades». En la parte inferior marque «Desbloquear», pulse «Aceptar» y ábralo de nuevo.
+
+5. Si el archivo desapareció o se eliminó solo
+Abra «Windows Security» ← «Virus & threat protection» ← «Protection history», seleccione el archivo y haga clic en «Restore».

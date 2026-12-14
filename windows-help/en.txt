@@ -1,0 +1,17 @@
+﻿eMood: guide for Windows
+How to open a blocked file? (Windows only)
+
+1. If your browser blocks the download
+In Edge or Chrome: in the downloads panel at the top, click the three dots and choose “Keep”. If a warning appears again, click “Show more” and then “Keep anyway”.
+
+2. Open the file you downloaded
+In the Downloads folder, double-click eMood-Trial30-Windows.exe.
+
+3. If “Windows protected your PC” appears
+Click “More info”, then “Run anyway”.
+
+4. If you click and the file does not open
+Right-click the file and choose “Properties”. At the bottom of the window tick “Unblock”, click “OK” and open the file again.
+
+5. If the file disappeared or was deleted on its own
+Open “Windows Security” → “Virus & threat protection” → “Protection history”, select the file and click “Restore”.

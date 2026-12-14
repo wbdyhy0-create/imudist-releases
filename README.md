@@ -9,13 +9,13 @@
 
 **גרסה 0.0.75**
 
-**חובה לקרוא את [מדריך ההתקנה](https://emood.app/he/install.html) לפני ההורדה.** כפתור ההורדה מחכה בסוף המדריך.
+**לפני הורדה ל־Windows חובה לקרוא את [מדריך ההתקנה](https://emood.app/he/install.html).** כפתור ההורדה מחכה בסוף המדריך.
 
 | מערכת | הורדה |
 |---|---|
 | Windows | [קוראים את המדריך ומורידים](https://emood.app/he/install.html#windows) |
-| Mac עם שבב Apple (M1 ומעלה) | [קוראים את המדריך ומורידים](https://emood.app/he/install.html#mac) |
-| Mac עם Intel | [קוראים את המדריך ומורידים](https://emood.app/he/install.html#mac) |
+| Mac עם שבב Apple (M1 ומעלה) | [הורדה](https://emood.app/api/dl?f=mac-arm) |
+| Mac עם Intel | [הורדה](https://emood.app/api/dl?f=mac-intel) |
 
 <!-- trial30:end -->
 

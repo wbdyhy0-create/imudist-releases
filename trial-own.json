@@ -8,7 +8,7 @@
     "ar": "ميزات جديدة\n• إصدار Mac موقّع رسميًا ومعتمد من Apple، لأجهزة Apple Silicon وIntel: يُثبَّت ويُفتح دون حظر macOS.\n• موازنة الأسطر: يمكن للفقرة أو لنمط الفقرة توزيع الأسطر بأطوال متساوية، دون كلمة وحيدة في السطر الأخير.\n• في شريط النص أربعة أزرار تحدد موضع النص في ارتفاع الإطار.\n• عند التشغيل الأول يبحث البرنامج في الأقراص عن خطوط غير مثبتة ويضيفها.\n• ملف > استيراد: خيار مستقل لملفات Illustrator (AI)، وشريط تقدم عند استيراد PDF وIllustrator وEPS.\n\nتحسينات\n• فتح ملف PDF للتحرير أصبح أدقّ: تبقى الأسطر والصفحات في مكانها، والتشكيل على الحرف الصحيح، والأقواس وعلامات الترقيم في الاتجاه الصحيح.\n• لا يدخل أي عنصر مقفلًا من الملفات المستوردة.\n\nإصلاحات\n• ملفات AI وEPS التي لم تكن تُفتح تُفتح الآن.\n• الملف المفتوح من الشاشة الرئيسية يملأ صفحاته فورًا.\n• أزرار لوحة التحكم للعنصر المحدد تعمل الآن.\n• اللوحات العائمة: كل الألسنة ظاهرة، وإغلاق النافذة العائمة يعيد اللوحات إلى مكانها.",
     "ru": "Новые возможности\n• Версия для Mac официально подписана и заверена Apple, для Apple Silicon и Intel: устанавливается и открывается без блокировки macOS.\n• Выравнивание длины строк: абзац или стиль абзаца может делить строки на равные, без одинокого слова в последней строке.\n• На панели текста четыре кнопки задают положение текста по высоте фрейма.\n• При первом запуске программа ищет на дисках неустановленные шрифты и добавляет их.\n• Файл > Импорт: отдельный пункт для файлов Illustrator (AI) и индикатор хода импорта PDF, Illustrator и EPS.\n\nУлучшения\n• Открытие PDF для редактирования точнее: строки и страницы остаются на месте, огласовки стоят на своих буквах, скобки и знаки препинания направлены верно.\n• Из импортированных файлов ничего не приходит заблокированным.\n\nИсправления\n• Файлы AI и EPS, которые не открывались, теперь открываются.\n• Файл, открытый с начального экрана, сразу заполняет страницы.\n• Кнопки панели управления выделенного объекта теперь работают.\n• Плавающие панели: видны все вкладки, а при закрытии окна панели возвращаются на место."
   },
-  "pub_date": "2026-12-14T17:02:52.653Z",
+  "pub_date": "2026-12-14T17:02:56.125Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmkvKzFzcllaa1ppNUFYUHdEL3puVng5RndEaTdTWlVOVkJjVTFPUVhoL21vRFRMcVZ0aFZIcjFqRkczbXFSNzVYWlNpd2ZibkNYZitFeWEvVzl4c3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY3NTgwCWZpbGU6ZU1vb2QgVHJpYWwgMzBfMC4wLjc1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjAuNzUKSkFzNXJZaklFbXNEVWJaTmgydEFTeXhiSUxHK1NnTlUrT2d4MnZLd0RrQnFEejZJeTZMdko3dE5ndTZDTERiZWpjcEVkZjkyWkpuVHczaXpmT0hwREE9PQo=",
@@ -17,6 +17,10 @@
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdnRydUdXMHV6QnRTQTdoamg5eVF4NjdQYVFjc3dMS3M2OW11a0lCcVVZaXRFbXM4bmJhMklUTmE1OWpXMkFNQlFpVnRhc1ZvQTUrNWwrRDlrYnFBZmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY3MjI0CWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC43NQpjZGpIb2liZHdseFFjQjRJTUJWbmZkUlFERWRVVjFJWS9yOFBsWnU1MUVRaW5rMUUxOGtrKzY3akl4SGdNK1JLSXBUZlhrWDdnR2l4TVUyTHJvazVCUT09Cg==",
       "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.75-trial30/eMood-Trial30_0.0.75_aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdnJJSVNxWFJmQzJGR0lUek5zM3JNMGNEQmx6Q2lOYUtTTTZaRHFlMFl0MjVRbjduUDJxMktqMjdTaUIxSmhyZFV3cDhyZDJZOEE1NkIwbnhMd1c5Z1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjY3NjI4CWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC43NQpZUmJ1ZFN4WW1wS2ZLZTdaUnFQaTREVXJBL0FnYkgrSlJEdXJNNHQzRmMrb1FiVFdFYTdiT3R5UDViOExBNlhnZkZmK0hxbnVCTXJjUnlOVndrdFBEUT09Cg==",
+      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.75-trial30/eMood-Trial30_0.0.75_x86_64.app.tar.gz"
     }
   }
 }

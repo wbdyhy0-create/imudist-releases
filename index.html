@@ -29,7 +29,6 @@
 <body>
 <main>
   <!-- trial30:start -->
-  <link rel="stylesheet" href="guide/guide.css">
   <style>
     main { max-width: 980px; }
     html[lang="he"] span[lang]:not([lang="he"]) { display: none; }
@@ -48,11 +47,7 @@
     .dl-buttons { margin: 18px 0 16px; }
     p.gate-version { margin: 0 0 12px; font-size: 15px; }
     p.gate-version a { color: #0B5E86; }
-    .dl-col a:not(.button):not(.gate-guide) { color: #0B5E86; }
-    .gate-top { margin: 0 0 14px; text-align: center; }
-    a.gate-guide { display: inline-block; padding: 6px 18px; border: 2px solid #E8710A; border-radius: 10px; background: #fff; color: #172D46; line-height: 1.4; text-decoration: none; box-shadow: 0 3px 10px rgba(232, 113, 10, .2); }
-    a.gate-guide strong { display: block; font-size: 16px; }
-    a.gate-guide > span { display: block; font-size: 12.5px; font-weight: 700; color: #9A3B00; }
+    .dl-col a:not(.button) { color: #0B5E86; }
     p.privacy { margin: 18px 0 0; color: #444; font-size: 13px; line-height: 1.6; text-align: start; }
   </style>
   <header>
@@ -70,34 +65,20 @@
   <section class="dl-card">
     <div class="dl-col dl-col-desktop">
       <h2><span lang="he">הורדת eMood לדסקטופ</span><span lang="en">Download eMood for desktop</span><span lang="es">Descargar eMood para escritorio</span><span lang="ar">تنزيل eMood لسطح المكتب</span><span lang="ru">Скачать eMood для компьютера</span></h2>
-      <p><a href="#guide"><span lang="he">איך פותחים קובץ שנחסם (מדריך התקנה)</span><span lang="en">How to open a blocked file (installation guide)</span><span lang="es">Cómo abrir un archivo bloqueado (guía de instalación)</span><span lang="ar">كيف تفتح ملفًا تم حجبه (دليل التثبيت)</span><span lang="ru">Как открыть заблокированный файл (руководство по установке)</span></a></p>
       <p><span lang="he">גרסת ניסיון חינמית ל־7 ימים ללא שום התחייבות.</span><span lang="en">A free 7-day trial with no commitment.</span><span lang="es">Versión de prueba gratuita de 7 días, sin ningún compromiso.</span><span lang="ar">نسخة تجريبية مجانية لمدة 7 أيام دون أي التزام.</span><span lang="ru">Бесплатная пробная версия на 7 дней без каких-либо обязательств.</span></p>
       <div class="dl-buttons">
         <a class="button" data-dl="win" href="https://emood.app/api/dl?f=win"><span lang="he">הורדה ל־Windows</span><span lang="en">Download for Windows</span><span lang="es">Descargar para Windows</span><span lang="ar">تنزيل لنظام Windows</span><span lang="ru">Скачать для Windows</span></a>
         <a class="button secondary" data-dl="mac-arm" href="https://emood.app/api/dl?f=mac-arm"><span lang="he">Mac עם שבב Apple (M1 ומעלה)</span><span lang="en">Mac with an Apple chip (M1 or later)</span><span lang="es">Mac con chip de Apple (M1 o posterior)</span><span lang="ar">Mac بشريحة Apple ‏(M1 فأحدث)</span><span lang="ru">Mac с чипом Apple (M1 и новее)</span></a>
         <a class="button secondary" data-dl="mac-intel" href="https://emood.app/api/dl?f=mac-intel"><span lang="he">Mac עם Intel</span><span lang="en">Mac with Intel</span><span lang="es">Mac con Intel</span><span lang="ar">Mac بمعالج Intel</span><span lang="ru">Mac с Intel</span></a>
       </div>
-      <div class="gate-top">
-        <a class="gate-guide" href="#guide"><strong><span lang="he">מדריך התקנה</span><span lang="en">Installation guide</span><span lang="es">Guía de instalación</span><span lang="ar">دليل التثبيت</span><span lang="ru">Руководство по установке</span></strong><span><span lang="he">לפני הורדה ל־Windows חובה לקרוא את המדריך</span><span lang="en">Read the guide before downloading for Windows</span><span lang="es">Antes de descargar para Windows, lea la guía</span><span lang="ar">اقرؤوا الدليل قبل التنزيل لنظام Windows</span><span lang="ru">Перед скачиванием для Windows прочитайте руководство</span></span></a>
-      </div>
       <p class="gate-version"><span lang="he">גרסה</span><span lang="en">Version</span><span lang="es">Versión</span><span lang="ar">الإصدار</span><span lang="ru">Версия</span> <bdi>0.0.75</bdi> · <a data-path="whats-new.html" href="https://emood.app/he/whats-new.html"><span lang="he">מה חדש</span><span lang="en">What's new</span><span lang="es">Novedades</span><span lang="ar">الجديد</span><span lang="ru">Что нового</span></a></p>
       <p class="privacy"><span lang="he">פרטיות: בלחיצה על כפתור הורדה נרשמים, לצורך ספירת הורדות בלבד, השעה, המדינה (בקירוב), המערכת שבחרתם ופרטי הדפדפן. כתובת האינטרנט שלכם אינה נשמרת.</span><span lang="en">Privacy: clicking a download button records, only to count downloads, the time, the country (approximate), the system you chose and browser details. Your internet address is not kept.</span><span lang="es">Privacidad: al pulsar un botón de descarga se registran, solo para contar descargas, la hora, el país (aproximado), el sistema elegido y datos del navegador. Su dirección de internet no se guarda.</span><span lang="ar">الخصوصية: عند النقر على زر تنزيل تُسجَّل، لغرض عدّ التنزيلات فقط، الساعة والبلد (تقريبًا) والنظام الذي اخترتموه وتفاصيل المتصفح. لا يُحفظ عنوانكم على الإنترنت.</span><span lang="ru">Конфиденциальность: при нажатии кнопки загрузки, только для подсчёта загрузок, записываются время, страна (приблизительно), выбранная система и сведения о браузере. Ваш интернет-адрес не сохраняется.</span></p>
     </div>
-  </section>
-  <section class="guide-card" id="guide">
-    <div id="guide-body"><p><a data-path="install.html" href="https://emood.app/he/install.html"><span lang="he">מדריך התקנה</span><span lang="en">Installation guide</span><span lang="es">Guía de instalación</span><span lang="ar">دليل التثبيت</span><span lang="ru">Руководство по установке</span></a></p></div>
   </section>
   <script>
     (function () {
       var SITE = 'https://emood.app'
       var LANGS = ["he","en","es","ar","ru"]
-      function loadGuide(lang) {
-        var body = document.getElementById('guide-body')
-        if (!body || !window.fetch) return
-        fetch('guide/' + lang + '.html').then(function (r) { if (!r.ok) throw new Error(r.status); return r.text() })
-          .then(function (html) { if (document.documentElement.lang === lang) body.innerHTML = html })
-          .catch(function () { body.innerHTML = '<p><a href="' + SITE + '/' + lang + '/install.html">' + SITE + '/' + lang + '/install.html</a></p>' })
-      }
       function setLang(lang) {
         if (LANGS.indexOf(lang) < 0) lang = 'he'
         var root = document.documentElement
@@ -106,7 +87,6 @@
         document.querySelectorAll('a[data-path]').forEach(function (a) { a.href = SITE + '/' + lang + '/' + a.getAttribute('data-path') })
         document.querySelectorAll('nav.langs button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false') })
         try { localStorage.setItem('emood-downloads-lang', lang) } catch (e) {}
-        loadGuide(lang)
       }
       var saved = null
       try { saved = localStorage.getItem('emood-downloads-lang') } catch (e) {}
@@ -115,18 +95,6 @@
         if (!e.target.closest) return
         var pick = e.target.closest('nav.langs button')
         if (pick) { setLang(pick.getAttribute('data-lang')); return }
-        var copy = e.target.closest('[data-copy]')
-        if (copy) {
-          var code = copy.parentNode.querySelector('code')
-          var spans = copy.querySelectorAll('span')
-          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code.textContent).then(function () {
-            spans[0].hidden = true; spans[1].hidden = false
-            setTimeout(function () { spans[0].hidden = false; spans[1].hidden = true }, 2000)
-          })
-          return
-        }
-        var done = e.target.closest('.inst-done a[data-dl]')
-        if (done) { var note = done.closest('.inst-done').querySelector('.inst-started'); if (note) note.hidden = false }
       })
     })()
   </script>

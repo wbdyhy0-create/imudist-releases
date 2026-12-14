@@ -1,10 +1,10 @@
 name: Publish the page of downloads
 
-# The page (index.html, its logo and the installation guide in guide/) is all that is published: the other files of this repository are not part of the site.
+# The page (index.html and its logo) is all that is published: the other files of this repository are not part of the site.
 on:
   push:
     branches: [main]
-    paths: [index.html, icon.png, 'guide/**', .github/workflows/pages.yml]
+    paths: [index.html, icon.png, .github/workflows/pages.yml]
   workflow_dispatch:
 
 permissions:
@@ -27,7 +27,7 @@ jobs:
       - name: Only the page
         run: |
           mkdir site
-          cp -r index.html icon.png guide site/
+          cp index.html icon.png site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

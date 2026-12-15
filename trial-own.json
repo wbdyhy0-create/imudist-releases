@@ -8,7 +8,7 @@
     "ar": "ميزات جديدة\n• الاشتراك الشهري أو السنوي يتجدد تلقائيًا: في نهاية الفترة يطلب البرنامج من emood.app الترخيص التالي ويفعّله، دون لصق سطر ترخيص.\n• مدير الأنماط: تبويب القواعد، قائمة قواعد محفوظة في المستند تمنح أنماطًا لفقرات كثيرة دفعة واحدة.\n\nتحسينات\n• الاشتراك المنتهي يوضح ذلك ويعرض خطط الاشتراك بدل نافذة انتهاء التجربة. ينتهي الاشتراك بعد يوم واحد من الفترة المدفوعة.\n• صفحة التنزيلات في الموقع أبسط: أزرار زرقاء، وتنزيلات Mac مباشرة.\n• المساعدة: ثلاثة عشر موضوعًا بلا دليل مترجم كُتبت الآن بالإنجليزية والعربية والروسية والإسبانية، وأُضيفت تلميحات قصيرة للقوائم.\n\nإصلاحات\n• استيراد IDML: إطار الأعمدة يبقى إطار أعمدة واحدًا، والصفحة الأم تحتفظ بالصفحة الأم التي تستند إليها.\n• شريط التحكم: ضربة الفرشاة المحددة تحصل مجددًا على قائمة أطرافها.",
     "ru": "Новые возможности\n• Месячная или годовая подписка продлевается сама: в конце периода программа запрашивает у emood.app следующую лицензию и активирует её, ничего вставлять не нужно.\n• Менеджер стилей: вкладка правил — список правил, хранящийся в документе, который назначает стили сразу многим абзацам.\n\nУлучшения\n• Истёкшая подписка сообщает об этом и предлагает тарифы вместо окна окончания пробного периода. Подписка заканчивается через день после оплаченного срока.\n• Страница загрузок на сайте стала проще: синие кнопки, а загрузки для Mac — напрямую.\n• Справка: тринадцать тем без переведённого руководства теперь написаны на английском, арабском, русском и испанском, а в меню добавлены краткие подсказки.\n\nИсправления\n• Импорт IDML: рамка с колонками остаётся одной рамкой с колонками, а шаблон сохраняет шаблон, на котором основан.\n• Панель управления: у выбранного штриха кисти снова есть меню концов."
   },
-  "pub_date": "2026-12-15T06:57:04.980Z",
+  "pub_date": "2026-12-15T06:57:09.387Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdnBXcGtjeWxGNmREMlh4b2NvOEhuc1JSbjRYV0lGTzFsZHh6MEtrWmVLS3g3ZHFVbXJxMS9NcEFNWDkxaU1XWXI3YWdjaXh5QUFQa3JDR2hPcFFiaFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE3NzMyCWZpbGU6ZU1vb2QgVHJpYWwgMzBfMC4wLjc2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjAuNzYKbFpwUlRiMVVubGNIVEFLaVJ6SVN6d1pBazg0NDNFKzlMTDhJTDlHUU5sWEhVOWZ3bStZYS9wMGFSWE9aeEFlSDYxN0FQczdwcDNjLzNlZUl0Nkh5QlE9PQo=",
@@ -17,6 +17,10 @@
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmg0THA1ZUtkT09mdzM5Q3JnZE4rcjFVRFg0blRUYXhPSW02RmZaZElXbFViTnFtSkxISHgwdG1ITWtZMzhzcVlqVEJOVmN3TE9QZ1NQcXJVU1RxbFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE3NjIyCWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC43NgpTbnpXOUF2NlJkeWR5bmxyRkRvcS9zd3VyYnB0cnhHeHlsQk9wOGFaQXRXVXZpVVJSdms1OWtjNXVaTVRrKzRKZngwUTZkZ1M0WEdQcmFkVS93Zm5BQT09Cg==",
       "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.76-trial30/eMood-Trial30_0.0.76_aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmpRdHZhdUtCSHBuT2h4OWhGWVBqR285dWJuWEFSN1V1R2VkZ0hjSlcwOU9sRklYQmRJOWlNazZOeWwzRUVGaCswOERVZlVZcHJTMTN5ZlBRbzd6NXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE3NzA5CWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC43NgpIaHBpVTZLU0tlc1ZoS2hkMkh3aXR5Qno0V1A0Mi9OMEplTGRPdm4rL0k5clptcHlmWUV2VHg3TG5McWRUNkJUS1YyNXBXTzVoNGZ2N1FZeng3UXNDUT09Cg==",
+      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.76-trial30/eMood-Trial30_0.0.76_x86_64.app.tar.gz"
     }
   }
 }

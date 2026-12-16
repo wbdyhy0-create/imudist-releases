@@ -8,7 +8,7 @@
     "ar": "ميزات جديدة\n• فتح ملفات INDD وINDT: يُفتح ملف التخطيط الأصلي مباشرة في eMood كمستند جديد، مع نصوصه وأنماطه وإطاراته وجداوله وصفحاته (ملف > استيراد > IDML / INDD، أو اسحبه إلى النافذة). متاح في البرنامج المثبّت على الحاسوب.",
     "ru": "Новые возможности\n• Открытие файлов INDD и INDT: исходный файл вёрстки открывается прямо в eMood как новый документ, с текстом, стилями, рамками, таблицами и страницами (Файл > Импорт > IDML / INDD или перетащите его в окно). Доступно в установленной программе."
   },
-  "pub_date": "2026-12-16T10:45:48.472Z",
+  "pub_date": "2026-12-16T10:45:52.523Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmx5NWJPYWY1aG1kaUhzY3hvcXdzUUtia1dsRyt5U0FOaE9oR1pIckRTcXF0NlM0SldCZTBkY1h6VThkcmM0QjRGUGZJN1NvTmkvYXBzV3FadlllMXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE3NTYyCWZpbGU6ZU1vb2QgVHJpYWwgMzBfMC4wLjc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjAuNzgKMDBzcXM1SjdTOCs2NzdsZWNOaWR5ZXU1YnZBSGlScEZIQ0ZLb0NWUUtTb1NuM2ppN2hkVEIwc3FzbmJJdXg3RmgzK2FvMlZzbUZWaU5pMnJPV2J2QXc9PQo=",
@@ -17,6 +17,10 @@
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdnBsbDNVVW5IS3JYeWtMT0VZZWFjOTFTU1g1YW9BQXlMVFdFU29FbmhGQTBJMnJscm9BSXhINUx1TW04Qmt4aTVBZFRNRU9rMXJDcjI5OEVMZVNEMVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE3MTcwCWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC43OApIRk5wUVhRVldGR0NaWDZSbEU2dE5qMjJHZk05eDlIaUV6QXlMRU5pSHNSYmd6QmVlWTZlMzlYcUFKY204RzlFWVJ3amxPTGNWNDhJZTg5LzFHcDFDdz09Cg==",
       "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.78-trial30/eMood-Trial30_0.0.78_aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmczKysvSWFuZmIydmxBbmx6UmJqYzk1SllWa09KVzl2YVNiQ044SjhGU0p0SS9ZdXhocUFzWlZEV3NRcU4yRGYvQW9wM3VGTmNBYm93M1E2RUk0N0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE3NzM5CWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC43OApQSU1tUUY0T3FtNVFoRlpDOGFpZFZqelp4V2p0NjljODZ6Y0Y2U3pBK1c4SkZYQXkxcWRYYmh4QVlHRUdvWmVWQnlETlhvRUdlWG9GZzF5R0tjR2FBQT09Cg==",
+      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.78-trial30/eMood-Trial30_0.0.78_x86_64.app.tar.gz"
     }
   }
 }

@@ -8,11 +8,15 @@
     "ar": "ميزات جديدة\n• يمكن الآن لأنماط الكائن أن تحدد أيضًا تخطيط إطار النص: نمط فقرة وأعمدة ومحاذاة إلى شبكة خط الأساس. صفحة «التخطيط» في النافذة أوضح وأصبحت ثانية في القائمة.",
     "ru": "Новые возможности\n• Стили объектов теперь могут задавать и макет текстовой рамки: стиль абзаца, колонки и выравнивание по базовой сетке. Страница «Макет» в окне стала заметнее и стоит второй в списке."
   },
-  "pub_date": "2026-12-16T11:08:04.697Z",
+  "pub_date": "2026-12-16T11:08:09.314Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmo2TGVVYWZ1THgvYzlzUmM0NDl6TFJFUFRyaXF2T2doczZ5VzhEWjZ4RTVYWjZlbWt0azJ0UVhmQnBEU1g2SklMbVplSUZtR3RaNUZyUzNjazA4QVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE5MTY0CWZpbGU6ZU1vb2QgVHJpYWwgMzBfMC4wLjc5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjAuNzkKbGpoM1lOT0xqRXpCYmp2V2pXZkpYMkVMQnlIWklZT3hpUU8rUkRHUEZLYjB5MlI1eDB1SXdwS1BOQXdTQ082aVBKbUVNc0l4SUFudnJjWVZmdk5tQWc9PQo=",
       "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.79-trial30/eMood-Trial30_0.0.79_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdnZ2V2lhbkZ4YmRtb3lMWHhzZUorSjBKMmJHTDFNWlgwTmpKRmQ2TkJ1SmIxMDJkOThWdG1XRGN2SnpqdzVPcE9HTnlPK0RzeVVrSjRsd1ZNMXlJNkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE4OTM0CWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC43OQplOFJKWEllZHlpVmVBWWhCRTdqRnE3cWlibEMwZUw4cXBBRk91dzNBR1Vpc1FaYVNGeGdEU0dBb0RoUDMxMXVwa0RUOFMvUlIrdU43dEI5S3NwQjREZz09Cg==",
+      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.79-trial30/eMood-Trial30_0.0.79_aarch64.app.tar.gz"
     }
   }
 }

@@ -1,26 +1,18 @@
 {
-  "version": "0.0.78",
-  "notes": "חידושים\n• פתיחת קובצי INDD ו-INDT: קובץ עימוד מקורי נפתח ישר ב-eMood כמסמך חדש, עם הטקסט, הסגנונות, המסגרות, הטבלאות והעמודים (קובץ > ייבוא > IDML / INDD, או גרירה אל החלון). אפשרי בתוכנה המותקנת במחשב.",
+  "version": "0.0.79",
+  "notes": "חידושים\n• סגנונות אובייקט: אפשר להגדיר בהם גם את פריסת תיבת הטקסט, כלומר סגנון פסקה, עמודות ויישור לרשת קו הבסיס. הדף „פריסה” בחלון בולט יותר וממוקם שני ברשימה.",
   "notesByLanguage": {
-    "he": "חידושים\n• פתיחת קובצי INDD ו-INDT: קובץ עימוד מקורי נפתח ישר ב-eMood כמסמך חדש, עם הטקסט, הסגנונות, המסגרות, הטבלאות והעמודים (קובץ > ייבוא > IDML / INDD, או גרירה אל החלון). אפשרי בתוכנה המותקנת במחשב.",
-    "en": "New features\n• Opening INDD and INDT files: a native layout file now opens straight in eMood as a new document, with its text, styles, frames, tables and pages (File > Import > IDML / INDD, or drag it onto the window). Available in the installed program.",
-    "es": "Funciones nuevas\n• Apertura de archivos INDD e INDT: un archivo de maquetación nativo se abre directamente en eMood como documento nuevo, con su texto, estilos, marcos, tablas y páginas (Archivo > Importar > IDML / INDD, o arrástrelo a la ventana). Disponible en el programa instalado.",
-    "ar": "ميزات جديدة\n• فتح ملفات INDD وINDT: يُفتح ملف التخطيط الأصلي مباشرة في eMood كمستند جديد، مع نصوصه وأنماطه وإطاراته وجداوله وصفحاته (ملف > استيراد > IDML / INDD، أو اسحبه إلى النافذة). متاح في البرنامج المثبّت على الحاسوب.",
-    "ru": "Новые возможности\n• Открытие файлов INDD и INDT: исходный файл вёрстки открывается прямо в eMood как новый документ, с текстом, стилями, рамками, таблицами и страницами (Файл > Импорт > IDML / INDD или перетащите его в окно). Доступно в установленной программе."
+    "he": "חידושים\n• סגנונות אובייקט: אפשר להגדיר בהם גם את פריסת תיבת הטקסט, כלומר סגנון פסקה, עמודות ויישור לרשת קו הבסיס. הדף „פריסה” בחלון בולט יותר וממוקם שני ברשימה.",
+    "en": "New features\n• Object styles can now also set the layout of a text frame: a paragraph style, columns and baseline-grid alignment. The Layout page of the window is more prominent and is second in the list.",
+    "es": "Funciones nuevas\n• Los estilos de objeto ahora también pueden definir el diseño de un marco de texto: un estilo de párrafo, columnas y alineación a la cuadrícula de línea base. La página «Diseño» de la ventana es más visible y aparece en segundo lugar de la lista.",
+    "ar": "ميزات جديدة\n• يمكن الآن لأنماط الكائن أن تحدد أيضًا تخطيط إطار النص: نمط فقرة وأعمدة ومحاذاة إلى شبكة خط الأساس. صفحة «التخطيط» في النافذة أوضح وأصبحت ثانية في القائمة.",
+    "ru": "Новые возможности\n• Стили объектов теперь могут задавать и макет текстовой рамки: стиль абзаца, колонки и выравнивание по базовой сетке. Страница «Макет» в окне стала заметнее и стоит второй в списке."
   },
-  "pub_date": "2026-12-16T10:45:52.523Z",
+  "pub_date": "2026-12-16T11:08:04.697Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmx5NWJPYWY1aG1kaUhzY3hvcXdzUUtia1dsRyt5U0FOaE9oR1pIckRTcXF0NlM0SldCZTBkY1h6VThkcmM0QjRGUGZJN1NvTmkvYXBzV3FadlllMXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE3NTYyCWZpbGU6ZU1vb2QgVHJpYWwgMzBfMC4wLjc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjAuNzgKMDBzcXM1SjdTOCs2NzdsZWNOaWR5ZXU1YnZBSGlScEZIQ0ZLb0NWUUtTb1NuM2ppN2hkVEIwc3FzbmJJdXg3RmgzK2FvMlZzbUZWaU5pMnJPV2J2QXc9PQo=",
-      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.78-trial30/eMood-Trial30_0.0.78_x64-setup.exe"
-    },
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdnBsbDNVVW5IS3JYeWtMT0VZZWFjOTFTU1g1YW9BQXlMVFdFU29FbmhGQTBJMnJscm9BSXhINUx1TW04Qmt4aTVBZFRNRU9rMXJDcjI5OEVMZVNEMVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE3MTcwCWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC43OApIRk5wUVhRVldGR0NaWDZSbEU2dE5qMjJHZk05eDlIaUV6QXlMRU5pSHNSYmd6QmVlWTZlMzlYcUFKY204RzlFWVJ3amxPTGNWNDhJZTg5LzFHcDFDdz09Cg==",
-      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.78-trial30/eMood-Trial30_0.0.78_aarch64.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmczKysvSWFuZmIydmxBbmx6UmJqYzk1SllWa09KVzl2YVNiQ044SjhGU0p0SS9ZdXhocUFzWlZEV3NRcU4yRGYvQW9wM3VGTmNBYm93M1E2RUk0N0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE3NzM5CWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC43OApQSU1tUUY0T3FtNVFoRlpDOGFpZFZqelp4V2p0NjljODZ6Y0Y2U3pBK1c4SkZYQXkxcWRYYmh4QVlHRUdvWmVWQnlETlhvRUdlWG9GZzF5R0tjR2FBQT09Cg==",
-      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.78-trial30/eMood-Trial30_0.0.78_x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmo2TGVVYWZ1THgvYzlzUmM0NDl6TFJFUFRyaXF2T2doczZ5VzhEWjZ4RTVYWjZlbWt0azJ0UVhmQnBEU1g2SklMbVplSUZtR3RaNUZyUzNjazA4QVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE5MTY0CWZpbGU6ZU1vb2QgVHJpYWwgMzBfMC4wLjc5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjAuNzkKbGpoM1lOT0xqRXpCYmp2V2pXZkpYMkVMQnlIWklZT3hpUU8rUkRHUEZLYjB5MlI1eDB1SXdwS1BOQXdTQ082aVBKbUVNc0l4SUFudnJjWVZmdk5tQWc9PQo=",
+      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.79-trial30/eMood-Trial30_0.0.79_x64-setup.exe"
     }
   }
 }

@@ -8,7 +8,7 @@
     "ar": "ميزات جديدة\n• المساعد الذكي: اختر أعلى اللوحة بين Claude و ChatGPT / Codex و Muse من Meta (إصدار أول، مع التثبيت والدخول من اللوحة).\n• مكتبة الفُرَش: إطارات جديدة، منها عشرة إطارات قوسية رمادية.\n\nتحسينات\n• ضبط منظّم بحروف OpenType البديلة، أيضًا في الحواشي والشروح والجداول.\n• لكل أمر في القوائم ولكل عنصر في الأشرطة شرح قصير.\n• أُزيلت من القوائم الأوامر الباهتة التي لم تكن تفعل شيئًا.\n• يمكن حفظ الخط المزدوج أو المتموّج كنمط.\n• يحصل الشكل الجديد على حدّ رفيع افتراضيًا.\n\nإصلاحات\n• تحديد النص بالسحب إلى أعلى يحافظ على نقطة البداية.\n• تُرجمت نصوص لم تكن مترجمة.",
     "ru": "Новые возможности\n• Умный помощник: вверху панели выбирайте Claude, ChatGPT / Codex или Muse от Meta (первая версия, установка и вход из панели).\n• Библиотека кистей: новые рамки, среди них десять серых арочных.\n\nУлучшения\n• Выключка с альтернативными буквами OpenType, в том числе в сносках, комментариях и таблицах.\n• У каждой команды меню и каждого элемента панелей есть краткая подсказка.\n• Из меню убраны неактивные команды, которые ничего не делали.\n• Двойную или волнистую линию можно сохранить как стиль.\n• Новая фигура по умолчанию получает тонкий контур.\n\nИсправления\n• При выделении текста перетаскиванием вверх начало сохраняется.\n• Переведены тексты, у которых не было перевода."
   },
-  "pub_date": "2026-12-25T14:07:48.695Z",
+  "pub_date": "2026-12-25T14:07:52.886Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmdCK0J6YzRQdE5uTG1jQlRuTWY2RXQ4L2FQeW1BZUkyKzZlZmpaam5uKzVTamxEZjdoeXE5M2JaODZJbGN3Qm9vTHExZGhIQ1dqRHZxdnJBT2JxQUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA2NjMyCWZpbGU6ZU1vb2QgVHJpYWwgMzBfMC4wLjg4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjAuODgKcjUrN0VEWEZsWEQwaVVrT3c2dzBQa1MyYU9wWTRINysxeW9qZ01KMTg4TWtFSWNabWNET000aGd2SjYycC84OUI2bEd1ZTIvdEs4d0JxMzc4WkU4QlE9PQo=",
@@ -17,6 +17,10 @@
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdm10bnFVQ2xtRE1ZUmRRdVJ6U2k0aUNJRzFla1Nzb0pVRzcxVSs3alh0d1k2bFlRVW9BWGNZbHhrNE83Ny9oUmVhRXJ3RWNXSFNXcXVUbXYySjVRSFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA2NjQwCWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC44OApsd21nckd1YXpGN3Q4UFdEQ1hUbVBGVjZSRk1wQkJCajhPODloblNEcE5OVE9PK2lpMlZXd01ZNkNwQ0kra0xtRnR5U01zTnZYdkhpbkNiSlhUSHJDUT09Cg==",
       "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.88-trial30/eMood-Trial30_0.0.88_aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmw5YVkySUVzTUlVVWRqNXdyaXlhWW43VmU2citlR0plbE1XNkJRb2x0QUV1MXIrT1NyQ2pqQUJuWktrVStRd3BRWGovTnNGU3Z2SDd1TDI2TFVvbFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA3Mjk1CWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC44OAo1c1kydUJxYVZVK1p5SkNNbkxQMTBwcTdnOWhUY2x2QUo0L1pqbUZsZVIrT1NzMVQzSzlEcUJYeW9xeVpiQzkraGs3eHp5aDFmTDhQc25oTkRUOGFEdz09Cg==",
+      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.88-trial30/eMood-Trial30_0.0.88_x86_64.app.tar.gz"
     }
   }
 }

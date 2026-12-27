@@ -8,11 +8,15 @@
     "ar": "ميزات جديدة\n• مكتبة الفُرَش: عشرة إطارات قوسية جديدة بالفضة والذهب.\n• استيراد ملف CSV: يدخل كجدول، مثل ملف Excel.\n\nتحسينات\n• إطار الفقرة وخطوطها: أُضيف خط متموّج.\n\nإصلاحات\n• فتح ملفات INDD: لم تعد الحواشي الختامية الطويلة تسقط، ويُحفظ الترقيم العبري، وتظهر زوايا إطار الفقرة وخلفيتها كما في الأصل.\n• استيراد IDML: النص المرتفع والمنخفض، وأرقام الصفحات العبرية، وعناصر الصفحة الأم التي استُبدلت أو حُذفت، ودرجة لون النص ومحيطه، والمجموعات داخل السطر.\n• استيراد IDML: لم تعد الفقرات المضبوطة يدويًا تظهر مضغوطة وأقصر بسطر أو سطرين.",
     "ru": "Новые возможности\n• Библиотека кистей: десять новых арочных рамок, серебряных и золотых.\n• Импорт файла CSV: он вставляется таблицей, как файл Excel.\n\nУлучшения\n• Рамка и линейки абзаца: добавлена волнистая линия.\n\nИсправления\n• Открытие файлов INDD: длинные концевые сноски больше не теряются, еврейская нумерация сохраняется, а углы рамки и заливки абзаца выглядят как в оригинале.\n• Импорт IDML: верхний и нижний индекс, еврейские номера страниц, заменённые или удалённые элементы страницы-шаблона, оттенок и обводка текста, группы внутри строки.\n• Импорт IDML: абзацы, подогнанные вручную, больше не выходят сжатыми и на строку-две короче."
   },
-  "pub_date": "2026-12-27T13:01:54.230Z",
+  "pub_date": "2026-12-27T13:01:59.015Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdnByQys2SFJKRnM1WkhoMkFNMjZDNVR3MnE3ZDlJQjRqTDVLR1RyVHJKcVlrbU9uNlhPY0xMRmZrem1McnRiMVZ6aEZBSCtEeE9OM3prYWhKQkNhWkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc1NjQxCWZpbGU6ZU1vb2QgVHJpYWwgMzBfMC4wLjg5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjAuODkKSHhBdVB5dk0zSnd5dWQ1L1Zhd3B4aXBhTzFYQkdSNXI5L2Z4TVd6TnNwK0FNNFNyRlZTVU8yRzhLNWF1UlFsVFNGdm5jVWdmYkU5OEliV3p0MzQvQVE9PQo=",
       "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.89-trial30/eMood-Trial30_0.0.89_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdnNCa3kxUE50RzJoRUpyWXYvNXhQbkhrQTlXVkswTjN2QmVUeTNTOFhTQXhMeWNWcW1UenJ1UG5BT1k1cCtBL3p0YkMvMnNpUTMxNmNjSWxMTzZpTXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc1NDMxCWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjAuMC44OQpoOXo2bjFENHlLSDdJVWpTem9zdzQyTkhVd2dMZENDNDh3WXdONUdZdFgwNlFPMzk0dEt1WDZHVFVZREI4bXVJTlhQWXhsdlE2WGJIdnpPOHlxTnBCUT09Cg==",
+      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v0.0.89-trial30/eMood-Trial30_0.0.89_aarch64.app.tar.gz"
     }
   }
 }

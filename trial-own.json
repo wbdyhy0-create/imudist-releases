@@ -8,11 +8,15 @@
     "ar": "ميزات جديدة\n• المساعد الذكي: مكتبة مهارات. 43 طريقة عمل جاهزة، مثل تنسيق كتاب وصفحة جمارا وكتاب صلوات والتجهيز للطباعة. يختار المساعد حسب المهمة، ويمكنك الاختيار بنفسك أيضًا.\n• المساعد الذكي: 12 مثالًا لتصميم كتب التوراة ينظر إليها المساعد ويصمّم وفقها.\n• مهارات وأمثلة خاصة بك: أضف مهارة من ملف أو اكتبها، وأضف صورًا كأمثلة، وأزل أي سطر بالضغط على ×، واستعد العناصر الأصلية.\n• مكتبة الفُرَش: 40 شريطًا للعناوين في ست سلاسل، وإطارات جديدة لصفحة العنوان.\n\nتحسينات\n• أداة التحديد: نقرة واحدة تحدد الإطار ويمكن سحبه فورًا، والنقر المزدوج يفتح النص.\n• فتح ملفات IDML التي فيها إطارات نص كثيرة: يصبح البرنامج جاهزًا للعمل بسرعة أكبر.\n• يظهر رقم الإصدار الآن مختصرًا: 1.0.\n\nإصلاحات\n• المساعد الذكي: حفظ الملفات وفتحها في الموقع الذي كتبته له يعمل الآن في البرنامج المثبّت أيضًا.",
     "ru": "Новые возможности\n• Умный помощник: библиотека навыков. 43 готовых способа работы: вёрстка книги, страница Гемары, сидур, подготовка к печати и другие. Помощник выбирает по задаче, можно выбрать и самому.\n• Умный помощник: 12 образцов оформления книг по Торе, по которым он оформляет документ.\n• Свои навыки и образцы: добавьте навык из файла или напишите его, добавьте изображения как образцы, уберите любую строку кнопкой × и верните исходные.\n• Библиотека кистей: 40 лент для заголовков в шести сериях и новые рамки для титульного листа.\n\nУлучшения\n• Инструмент выделения: один щелчок выделяет фрейм, и его сразу можно перетащить, а двойной щелчок открывает текст.\n• Открытие файлов IDML со множеством текстовых фреймов: программа быстрее готова к работе.\n• Номер версии теперь показывается кратко: 1.0.\n\nИсправления\n• Умный помощник: сохранение и открытие файлов по указанному вами пути теперь работает и в установленной программе."
   },
-  "pub_date": "2026-12-27T22:15:11.960Z",
+  "pub_date": "2026-12-27T22:15:22.661Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdmhZQU5uQndxRE9ITHhRSElqbFkzQ2NVYkNRZlhSdDNTa2JnYXVoazFyUGY2NWFJaXpNdjFoTnEwcHdZTncyYytUYzVla0ZOZnpKWGs4RzZpWk56WVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA4NzI5CWZpbGU6ZU1vb2QgVHJpYWwgMzBfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCktvbkJtbVVaaTdCUlVrU0g4ZXVwTVhKVEtLTjIwOWJydDgzUU9lOWsrT0FVbHJXQThmV2Q1bkxtMFV0Snd2QTd3UEZVRXdWb0taV3laVit4SkZyV0JnPT0K",
       "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v1.0.0-trial30/eMood-Trial30_1.0.0_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWHphUEVIc0pmdm5TWFlwUExRTVJPQnlBSVppSWMzWkdWYTZTZm5UYUlITEo3R2NsQU9WandHSy95amtYTmdZUVpFNzQ1TFZRcFhOU3locEpiWExkOGhYNHZHdWhNZ0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA4Njk0CWZpbGU6ZU1vb2QgVHJpYWwgMzAuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCldZQWt2Z3kxOU11NmFxOWtXZVY2U3BMVk9zbXZrdzN3YWFMckFiS0RGeW5Yam5NMGZvdGpnLzZwbkJ0eVVvQ05Edy9HdlJtN3cxUHdEc3V0YnFkaEJ3PT0K",
+      "url": "https://github.com/wbdyhy0-create/imudist-releases/releases/download/v1.0.0-trial30/eMood-Trial30_1.0.0_aarch64.app.tar.gz"
     }
   }
 }
